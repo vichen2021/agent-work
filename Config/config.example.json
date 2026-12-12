@@ -1,0 +1,22 @@
+{
+  "ticket_system": {
+    "type": "tapd",
+    "api_user": "YOUR_API_USER",
+    "api_password": "YOUR_API_PASSWORD",
+    "access_token": "",
+    "cookie": "",
+    "workspace_id": "YOUR_WORKSPACE_ID",
+    "base_url": "https://api.tapd.cn"
+  },
+  "paths": {
+    "tickets_pending": "工单/待处理",
+    "tickets_active": "工单/进行中",
+    "tickets_shelved": "工单/搁置",
+    "tickets_completed": "工单/已完成",
+    "workspace": "WorkSpace"
+  },
+  "filters": {
+    "status": ["planning","developing"],
+    "owner": "张三"
+  }
+}
